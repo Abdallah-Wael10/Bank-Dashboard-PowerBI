@@ -1,0 +1,29 @@
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+
+# Local data files — dataset intentionally excluded
+*.csv
+*.xlsx
+*.xls
+*.json
+*.parquet
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Temporary and backup files
+*.tmp
+*.bak
+~$*
